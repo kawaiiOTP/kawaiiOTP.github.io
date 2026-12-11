@@ -192,7 +192,7 @@
             </div>
 
             <div class="season-card__footer">
-              <span>上位マッチ：${season.rankText}</span>
+              <span>上位マッチ：ミスリル以上${season.rankText}</span>
               <span>${season.end.slice(0, 10).replaceAll("-", ".")}</span>
             </div>
 
