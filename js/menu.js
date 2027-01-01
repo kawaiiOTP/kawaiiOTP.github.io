@@ -121,13 +121,13 @@
       color: #9477b5;
     }
 
-    /* 調整履歴の見出し */
+    /* 記事の見出し */
     .kaworia-menu-heading {
       padding-bottom: 5px;
       font-weight: 600;
     }
 
-    /* 調整履歴の子項目 */
+    /* 記事の子項目 */
     .kaworia-menu-sub-link {
       padding: 8px 13px 8px 25px;
       color: #898095;
@@ -240,6 +240,32 @@
 
   addDivider();
 
+  // 記事
+  const articleHeading = document.createElement("span");
+  articleHeading.className = "kaworia-menu-heading";
+  articleHeading.textContent = "記事";
+  menu.appendChild(articleHeading);
+
+  addLink(
+    "すべての記事",
+    "https://kaworia.com/article/",
+    "kaworia-menu-sub-link"
+  );
+
+  addLink(
+    "数値系の最新状況まとめ",
+    "https://kaworia.com/article/data/",
+    "kaworia-menu-sub-link"
+  );
+
+  addLink(
+    "「エレナ」プレイガイド",
+    "https://kaworia.com/article/elena-guide/",
+    "kaworia-menu-sub-link"
+  );
+
+  addDivider();
+
   // 便利なまとめ画像
   addLink("便利なまとめ画像", "#");
   addDivider();
@@ -247,32 +273,6 @@
   // スキン関連
   addLink("スキン一覧", "https://kaworia.com/Skins/");
   addLink("実装日ランキング", "https://kaworia.com/Skins/ranking/");
-  addDivider();
-
-  // 調整履歴（見出しのみ・リンクなし）
-  const historyHeading = document.createElement("span");
-  historyHeading.className = "kaworia-menu-heading";
-  historyHeading.textContent = "調整履歴";
-  menu.appendChild(historyHeading);
-
-  addLink(
-    "特性・戦術スキル・武器スキル",
-    "#",
-    "kaworia-menu-sub-link"
-  );
-
-  addLink(
-    "実験体",
-    "#",
-    "kaworia-menu-sub-link"
-  );
-
-  addLink(
-    "武器・防具",
-    "#",
-    "kaworia-menu-sub-link"
-  );
-
   addDivider();
 
   // お問い合わせ・ギャラリー
